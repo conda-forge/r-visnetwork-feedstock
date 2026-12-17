@@ -3,7 +3,7 @@
 
 package:
   name: r-visnetwork
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 483794988dd808424f5457e510e3de212519b690da281f70b14aaf63038963da
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
